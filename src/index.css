@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+
+.flip-item {
+    font-size: 18px;
+    font-weight: 500;
+    transform: rotateY(0deg);
+    transform-style: preserve-3d;
+    transition: transform 0.8s cubic-bezier(0.19, 1, 0.22, 1), color 0.12s ease-in-out;
+    backface-visibility: hidden;
+    cursor: pointer;
+    color: #fafafa;
+}
+
+.flip-item:hover {
+    transform: rotateY(360deg);
+}
